@@ -13,3 +13,28 @@ html {
 body {
     padding: 2vh; 
 }
+
+main {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+img {
+    width: 100%;
+    height: auto;
+}
+
+/* Two-column layout */
+@media (max-width: 900px) {
+    main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* One-column layout */
+@media (max-width: 600px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
