@@ -38,3 +38,7 @@ img {
         grid-template-columns: 1fr;
     }
 }
+
+section {
+    padding: 1rem;
+}
