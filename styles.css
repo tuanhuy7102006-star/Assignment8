@@ -1,0 +1,15 @@
+
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 1.2vw; 
+    line-height: 1.6;
+    font-family: Arial, sans-serif;
+}
+body {
+    padding: 2vh; 
+}
